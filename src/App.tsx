@@ -1,5 +1,6 @@
 import "./App.css";
 import Carousel from "./components/carousel";
+import { BrowserRouter, Route, Routes, Link } from "react-router-dom";
 
 function App() {
   return (
